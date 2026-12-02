@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Munia Elayyan | Full-Stack Developer</title>
+<meta name="description" content="Munia Elayyan — Full-Stack Developer & Computer Systems Engineering student at PTUK. React, Node.js, Express, Supabase, PostgreSQL.">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16.png?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon/favicon-48.png?v=3">
+<link rel="shortcut icon" href="assets/images/favicon/favicon.ico?v=3">
+<link rel="apple-touch-icon" href="assets/images/favicon/apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="garden" aria-hidden="true"><div class="photo"></div><div class="veil"></div><canvas id="petals"></canvas></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<header>
+<nav class="navbar">
+<a class="logo" href="#home">Munia<span>.</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+<li><a href="#achievements">Achievements</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<a href="assets/docs/Munia-Elayyan-CV.pdf" download class="cv-btn"><i class="fa-solid fa-download"></i> CV</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-text reveal">
+<p class="eyebrow">Welcome to my garden</p>
+<h1>Munia <em>Elayyan</em></h1>
+<h2>Full-Stack Developer</h2>
+<p class="tagline">Computer Systems Engineer · React · Node.js · Supabase · PostgreSQL</p>
+<p class="lead">I build meaningful, elegant digital products — from the interface you see to the database behind it.</p>
+<p class="availability"><i class="fa-solid fa-seedling"></i> Open to internships, collaborations &amp; junior full-stack roles</p>
+<div class="buttons">
+<a class="btn primary" href="#projects">View Projects</a>
+<a class="btn ghost" href="assets/docs/Munia-Elayyan-CV.pdf" download><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+</div>
+<div class="socials">
+<a href="https://github.com/MuniaElayyan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="https://www.linkedin.com/in/muniaelayyan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+<a href="https://www.instagram.com/muniaelayyan2026/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="mailto:muniaelayyan2024@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+</div>
+</div>
+<div class="hero-image reveal"><div class="arch" id="tilt"><img src="assets/images/new/hero-photo.jpg" alt="Munia Elayyan"></div></div>
+</section>
+
+<section class="about" id="about">
+<h2 class="section-title reveal">About Me</h2>
+<div class="about-card reveal">
+<p>I’m a third-year Computer Systems Engineering student at Palestine Technical University – Kadoorie (PTUK), passionate about software development and building meaningful digital solutions.</p>
+<p>I have hands-on experience in Full-Stack Development using React, JavaScript, TypeScript, Node.js, Express.js, Supabase, and PostgreSQL. I’ve built projects including a bilingual e-learning platform and an e-commerce store.</p>
+<p>I’m continuously developing my technical and problem-solving skills, and I’m open to internships, collaborations, and opportunities to grow as a developer.</p>
+<div class="stats">
+<div><b data-count="680">0</b><span>Hours of Front-End training</span></div>
+<div><b data-count="3">0</b><span>Full-Stack projects</span></div>
+<div><b data-count="50">0</b><span>Certificates &amp; trainings</span></div>
+<div><b data-count="4">0</b><span>Ambassador &amp; leadership roles</span></div>
+</div>
+</div>
+</section>
+
+<section class="skills" id="skills">
+<h2 class="section-title reveal">Skills &amp; Stack</h2>
+<div class="skills-container" id="skillsGrid"></div>
+</section>
+
+<section class="projects" id="projects">
+<h2 class="section-title reveal">Projects</h2>
+<p class="sub reveal">Full-stack products first, then selected front-end work.</p>
+<div class="project-grid" id="projectGrid"></div>
+</section>
+
+<section class="achievements" id="achievements">
+<h2 class="section-title reveal">Achievements</h2>
+<div class="ach-grid" id="achGrid"></div>
+</section>
+
+<section class="certificates" id="certificates">
+<h2 class="section-title reveal">Top Certificates</h2>
+<p class="sub reveal">Highlights from my 50+ certificates — tap any to view.</p>
+<div class="cert-grid" id="certGrid"></div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title reveal">Let’s Grow Something Together</h2>
+<div class="contact-wrap reveal">
+<div class="contact-links">
+<a href="mailto:muniaelayyan2024@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+<a href="https://www.linkedin.com/in/muniaelayyan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+<a href="https://github.com/MuniaElayyan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="https://www.instagram.com/muniaelayyan2026/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+</div>
+<form id="contactForm" action="https://formsubmit.co/6eb04e8aa535860a4d73980fdf4e3872" method="POST">
+<input type="hidden" name="_subject" value="New message from your portfolio website">
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label for="n">Name</label><input id="n" name="Name" required placeholder="Your name">
+<label for="e">Email</label><input id="e" name="Email" type="email" required placeholder="you@example.com">
+<label for="m">Message</label><textarea id="m" name="Message" required placeholder="Tell me about your idea or opportunity…"></textarea>
+<button type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+<p class="form-note" id="formNote"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer><div class="footer-logo">Munia Elayyan</div><p>© 2026 Munia Elayyan · Full-Stack Developer · Palestine</p></footer>
+
+<button class="chat-fab" id="chatFab" aria-label="Ask Munia's AI" title="Ask about Munia"><img src="assets/images/new/daisy.png" alt=""><span>Ask about Munia</span></button>
+<div class="bubble" id="bubble" role="status" hidden><button class="bx" id="bubbleX" aria-label="Dismiss">×</button><b>Ask me about Munia 🌿</b></div>
+<div class="chat" id="chat" role="dialog" aria-label="Munia's AI assistant" hidden>
+<div class="chat-head"><img src="assets/images/new/hero-photo.jpg" alt=""><div><b>Munia’s AI Assistant</b><small>Ask me anything about Munia</small></div><button id="chatClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+<div class="chat-body" id="chatBody"></div>
+<div class="chips" id="chips"></div>
+<form id="chatForm"><input id="chatInput" placeholder="Ask about skills, projects, CV…" autocomplete="off"><button aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></form>
+</div>
+
+<div class="lightbox" id="lightbox" hidden><button id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button><img id="lbImg" alt=""><a id="lbOpen" target="_blank" rel="noopener">Open original</a></div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
