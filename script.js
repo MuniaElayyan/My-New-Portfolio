@@ -101,17 +101,27 @@ addEventListener("scroll", () => { photo.style.marginTop = scrollY * -0.05 + "px
   })();
 })();
 
-/* ---------- Contact form ---------- */
+/* ---------- Contact form ----------
+   Paste your free Web3Forms access key between the quotes (get it at web3forms.com). Leave empty to use FormSubmit. */
+const WEB3FORMS_KEY = "";
 (function () {
   const f = $("#contactForm"), n = $("#formNote");
   f.addEventListener("submit", async (e) => {
     e.preventDefault(); const b = f.querySelector("button"), o = b.innerHTML; b.disabled = true; b.textContent = "Sending…";
     try {
-      const r = await fetch("https://formsubmit.co/ajax/6eb04e8aa535860a4d73980fdf4e3872", { method: "POST", headers: { Accept: "application/json" }, body: new FormData(f) });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || String(j.success) !== "true") throw new Error(j.message || "failed");
+      let ok, msg;
+      if (WEB3FORMS_KEY) {
+        const d = Object.fromEntries(new FormData(f)); 
+        const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ access_key: WEB3FORMS_KEY, subject: "New message from your portfolio website", from_name: "Portfolio Website", name: d.Name, email: d.Email, message: d.Message }) });
+        const j = await r.json().catch(() => ({})); ok = r.ok && j.success === true; msg = j.message;
+      } else {
+        const r = await fetch("https://formsubmit.co/ajax/6eb04e8aa535860a4d73980fdf4e3872", { method: "POST", headers: { Accept: "application/json" }, body: new FormData(f) });
+        const j = await r.json().catch(() => ({})); ok = r.ok && String(j.success) === "true"; msg = j.message;
+      }
+      if (!ok) throw new Error(msg || "failed");
       n.textContent = "Thank you! Your message reached Munia’s inbox 🍃"; f.reset();
-    } catch (err) { n.textContent = "Couldn’t send right now — please email muniaelayyan2024@gmail.com directly."; console.warn("FormSubmit:", err.message); }
+    } catch (err) { n.textContent = "Couldn’t send right now — please email muniaelayyan2024@gmail.com directly. (" + err.message + ")"; console.warn("Contact form:", err.message); }
     b.disabled = false; b.innerHTML = o;
   });
 })();
